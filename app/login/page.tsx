@@ -1,0 +1,89 @@
+"use client";
+
+import Link from "next/link";
+import { Button } from "../_components/primitives/Button";
+import { Input } from "../_components/primitives/Input";
+import { NavigationBar } from "../_components/layout/NavigationBar";
+import { Footer } from "../_components/layout/Footer";
+import { useState } from "react";
+
+export default function LoginPage() {
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+
+  return (
+    <>
+      <NavigationBar />
+      <main className="flex-1 flex items-center justify-center px-6 py-24">
+        <div className="w-full max-w-[420px] flex flex-col gap-10">
+          <div className="flex flex-col gap-4">
+            <h1 className="text-heading font-[500] text-off-black-ink leading-[1.14] -tracking-[0.56px]">
+              Log in
+            </h1>
+            <p className="text-body font-[400] text-graphite">
+              Access your courses and continue learning.
+            </p>
+          </div>
+
+          <form
+            className="flex flex-col gap-6"
+            onSubmit={(e) => e.preventDefault()}
+          >
+            <Input
+              label="Email"
+              type="email"
+              placeholder="you@email.com"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+            />
+            <Input
+              label="Password"
+              type="password"
+              placeholder="••••••••"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+            />
+            <Button variant="filled" className="w-full text-white justify-center mt-2">
+              Log in
+            </Button>
+          </form>
+
+          <div className="flex items-center gap-4">
+            <hr className="flex-1 border-0 h-px bg-ash" />
+            <span className="text-caption font-[400] text-stone">or</span>
+            <hr className="flex-1 border-0 h-px bg-ash" />
+          </div>
+
+          <Button variant="ghost" className="w-full justify-center border border-ash rounded-[28px]">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <circle cx="12" cy="12" r="4" />
+              <path d="M21.5 12H12" />
+            </svg>
+            Continue with Google
+          </Button>
+
+          <p className="text-body-sm font-[400] text-graphite text-center">
+            Don&apos;t have an account?{" "}
+            <Link
+              href="/register"
+              className="text-off-black-ink underline underline-offset-2 hover:text-graphite transition-colors font-[500]"
+            >
+              Create one here
+            </Link>
+          </p>
+        </div>
+      </main>
+      <Footer />
+    </>
+  );
+}
