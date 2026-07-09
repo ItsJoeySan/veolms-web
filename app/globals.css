@@ -26,15 +26,24 @@
   --leading-display: 0.89;
   --tracking-display: -2.7px;
 
-  --color-electric-lime: #533afd;
-  --color-off-black-ink: #14140f;
-  --color-off-white-canvas: #f5f5eb;
+  --color-indigo-ink: #533afd;
+  --color-midnight-ink: #061b31;
+  --color-periwinkle-wash: #f5f5eb;
   --color-pure-white: #ffffff;
-  --color-ash: #d2d2c8;
-  --color-graphite: #6e6e64;
+  --color-lavender-border: #b9b9f9;
+  --color-graphite: #14140f;
   --color-deep-charcoal: #30302a;
-  --color-stone: #919183;
   --color-smoke: #b9b9b7;
+  --color-indigo-hover: #7389ff;
+  --color-slate: #64748d;
+  --color-steel: #50617a;
+  --color-smoke: #839bc8;
+  --color-mist: #f8fafd;
+  --color-frost: #e5edf5;
+  --color-lilac-border: #d6d9fc;
+  --color-periwinkle-wash: #e8e9ff;
+  --color-deep-violet: #182659;
+  --color-amethyst-edge: #7f71e6;
 
   --spacing-4: 4px;
   --spacing-8: 8px;
@@ -67,13 +76,13 @@
 
   body {
     font-family: var(--font-otsono);
-    color: var(--color-off-black-ink);
-    background-color: var(--color-pure-white);
+    color: var(--color-midnight-ink);
+    background-color: var(--color-mist);
   }
 
   ::selection {
-    background-color: var(--color-electric-lime);
-    color: var(--color-off-black-ink);
+    background-color: var(--color-indigo-ink);
+    color: var(--color-pure-white);
   }
 
   @keyframes skeleton-pulse {

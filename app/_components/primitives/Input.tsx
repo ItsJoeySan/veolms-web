@@ -18,7 +18,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
         {label && (
           <label
             htmlFor={inputId}
-            className="text-body-sm font-[500] text-off-black-ink"
+            className="text-body-sm font-[500] text-midnight-ink"
           >
             {label}
           </label>
@@ -29,8 +29,8 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
             error
               ? "border-red-400"
               : focused
-                ? "border-off-black-ink"
-                : "border-ash hover:border-graphite"
+                ? "border-midnight-ink"
+                : "border-lavender-border hover:border-graphite"
           )}
         >
           <input
@@ -45,7 +45,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
               props.onBlur?.(e);
             }}
             className={cn(
-              "w-full bg-transparent px-4 py-3 text-body text-off-black-ink placeholder:text-smoke outline-none font-[400]",
+              "w-full bg-transparent px-4 py-3 text-body text-midnight-ink placeholder:text-smoke outline-none font-[400]",
               className
             )}
             {...props}

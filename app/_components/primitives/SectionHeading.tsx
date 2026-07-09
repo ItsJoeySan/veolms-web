@@ -22,7 +22,7 @@ export function SectionHeading({
           {label}
         </span>
       )}
-      <Tag className="text-heading-lg font-[500] text-off-black-ink leading-[1] -tracking-[1.8px] max-w-3xl">
+      <Tag className="text-heading-lg font-[500] text-midnight-ink leading-[1] -tracking-[1.8px] max-w-3xl">
         {heading}
       </Tag>
       {paragraph && (

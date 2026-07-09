@@ -11,11 +11,11 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantStyles: Record<ButtonVariant, string> = {
   filled:
-    "bg-electric-lime text-off-black-ink hover:brightness-95 border border-transparent",
+    "bg-indigo-ink text-midnight-ink hover:brightness-95 border border-transparent",
   ghost:
-    "bg-transparent text-off-black-ink hover:text-graphite border border-transparent",
+    "bg-transparent text-midnight-ink hover:text-graphite border border-transparent",
   underline:
-    "bg-transparent text-off-black-ink border-b border-off-black-ink hover:text-graphite hover:border-graphite rounded-none px-0",
+    "bg-transparent text-midnight-ink border-b border-midnight-ink hover:text-graphite hover:border-graphite rounded-none px-0",
 };
 
 export const Button = forwardRef<HTMLButtonElement, ButtonProps>(

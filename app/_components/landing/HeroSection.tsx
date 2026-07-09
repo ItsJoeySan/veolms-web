@@ -3,7 +3,7 @@ import { Button } from "../primitives/Button";
 
 export function HeroSection() {
   return (
-    <section className="bg-electric-lime">
+    <section className="bg-indigo-ink selection:bg-frost selection:text-indigo-ink">
       <div className="max-w-[1200px] mx-auto px-6 md:px-10 py-20 md:py-32">
         <div className="flex flex-col items-start gap-8 max-w-4xl">
           <div className="flex flex-col items-start gap-6">

@@ -17,7 +17,7 @@ export default function LoginPage() {
       <main className="flex-1 flex items-center justify-center px-6 py-24">
         <div className="w-full max-w-[420px] flex flex-col gap-10">
           <div className="flex flex-col gap-4">
-            <h1 className="text-heading font-[500] text-off-black-ink leading-[1.14] -tracking-[0.56px]">
+            <h1 className="text-heading font-[500] text-midnight-ink leading-[1.14] -tracking-[0.56px]">
               Log in
             </h1>
             <p className="text-body font-[400] text-graphite">
@@ -49,12 +49,12 @@ export default function LoginPage() {
           </form>
 
           <div className="flex items-center gap-4">
-            <hr className="flex-1 border-0 h-px bg-ash" />
-            <span className="text-caption font-[400] text-stone">or</span>
-            <hr className="flex-1 border-0 h-px bg-ash" />
+            <hr className="flex-1 border-0 h-px bg-lavender-border" />
+            <span className="text-caption font-[400] text-deep-violet">or</span>
+            <hr className="flex-1 border-0 h-px bg-lavender-border" />
           </div>
 
-          <Button variant="ghost" className="w-full justify-center border border-ash rounded-[28px]">
+          <Button variant="ghost" className="w-full justify-center border border-lavender-border rounded-[28px]">
             <svg
               width="18"
               height="18"
@@ -76,7 +76,7 @@ export default function LoginPage() {
             Don&apos;t have an account?{" "}
             <Link
               href="/register"
-              className="text-off-black-ink underline underline-offset-2 hover:text-graphite transition-colors font-[500]"
+              className="text-midnight-ink underline underline-offset-2 hover:text-graphite transition-colors font-[500]"
             >
               Create one here
             </Link>

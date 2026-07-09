@@ -8,7 +8,7 @@ import type { Stat } from "@/app/lib/types";
 function StatBlock({ stat }: { stat: Stat }) {
   return (
     <div className="flex flex-col gap-3 items-center md:items-start">
-      <span className="text-[clamp(40px,6vw,60px)] font-[500] text-off-black-ink leading-[1] -tracking-[1.8px]">
+      <span className="text-[clamp(40px,6vw,60px)] font-[500] text-midnight-ink leading-[1] -tracking-[1.8px]">
         {stat.value}
       </span>
       <span className="text-body font-[400] text-graphite">{stat.label}</span>

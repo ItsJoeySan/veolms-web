@@ -6,7 +6,7 @@ export function Skeleton({
 }: React.HTMLAttributes<HTMLDivElement>) {
   return (
     <div
-      className={cn("skeleton-pulse rounded-lg bg-ash", className)}
+      className={cn("skeleton-pulse rounded-lg bg-lavender-border", className)}
       {...props}
     />
   );

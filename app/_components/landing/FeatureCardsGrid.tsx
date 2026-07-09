@@ -11,7 +11,7 @@ function FeatureCard({ feature }: { feature: Feature }) {
       <span className="text-eyebrow font-[500] text-graphite uppercase tracking-[0.1em]">
         {feature.icon}
       </span>
-      <h3 className="text-heading font-[500] text-off-black-ink leading-[1.14] -tracking-[0.56px]">
+      <h3 className="text-heading font-[500] text-midnight-ink leading-[1.14] -tracking-[0.56px]">
         {feature.title}
       </h3>
       <p className="text-body font-[400] text-graphite leading-[1.5]">

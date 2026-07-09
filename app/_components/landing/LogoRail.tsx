@@ -17,7 +17,7 @@ export function LogoRail() {
         {logos.map((logo) => (
           <div
             key={logo.name}
-            className="text-body-lg font-[500] text-stone hover:text-graphite transition-colors select-none"
+            className="text-body-lg font-[500] text-deep-violet hover:text-graphite transition-colors select-none"
           >
             {logo.name}
           </div>

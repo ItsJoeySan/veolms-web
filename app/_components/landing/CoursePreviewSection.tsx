@@ -8,22 +8,22 @@ import type { Course } from "@/app/lib/types";
 
 function CourseCard({ course }: { course: Course }) {
   return (
-    <article className="bg-off-white-canvas rounded-[28px] p-10 flex flex-col gap-6 group cursor-pointer">
-      <div className="w-full aspect-video bg-ash/40 rounded-2xl flex items-center justify-center overflow-hidden">
+    <article className="bg-periwinkle-wash rounded-[28px] p-10 flex flex-col gap-6 group cursor-pointer">
+      <div className="w-full aspect-video bg-lavender-border/40 rounded-2xl flex items-center justify-center overflow-hidden">
         <span className="text-caption font-[500] text-graphite uppercase tracking-[0.1em]">
           {course.category}
         </span>
       </div>
       <div className="flex flex-col gap-3">
-        <h3 className="text-heading font-[500] text-off-black-ink leading-[1.14] -tracking-[0.56px] group-hover:text-graphite transition-colors">
+        <h3 className="text-heading font-[500] text-midnight-ink leading-[1.14] -tracking-[0.56px] group-hover:text-graphite transition-colors">
           {course.title}
         </h3>
         <span className="text-body-sm font-[400] text-graphite">
           {course.instructor}
         </span>
-        <div className="flex items-center gap-4 text-caption font-[400] text-stone">
+        <div className="flex items-center gap-4 text-caption font-[400] text-deep-violet">
           <span>{course.lessons} lessons</span>
-          <span className="w-px h-3 bg-ash" />
+          <span className="w-px h-3 bg-lavender-border" />
           <span>{course.duration}</span>
         </div>
       </div>
